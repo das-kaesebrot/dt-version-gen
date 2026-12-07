@@ -9,7 +9,7 @@ RUN go mod download
 COPY . .
 RUN go build -v -o /usr/local/bin/app .
 
-FROM docker.io/library/alpine:3@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM docker.io/library/alpine:3@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 ARG APP_WORKDIR="/var/opt/dt-version-gen"
 
