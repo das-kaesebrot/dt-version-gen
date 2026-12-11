@@ -1,3 +1,3 @@
 module dev.kaesebrot.eu/version-gen
 
-go 1.25.6
+go 1.27.4
